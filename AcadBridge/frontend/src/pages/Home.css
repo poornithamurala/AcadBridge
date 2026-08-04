@@ -1,0 +1,245 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    color:#333;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px 8%;
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+    color:white;
+}
+
+.hero-content{
+    max-width:850px;
+}
+
+.hero h1{
+    font-size:3.8rem;
+    margin-bottom:20px;
+    font-weight:700;
+}
+
+.hero h2{
+    font-size:2rem;
+    font-weight:500;
+    margin-bottom:25px;
+}
+
+.hero p{
+    font-size:1.1rem;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+.hero-buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.btn-primary,
+.btn-secondary{
+    padding:14px 30px;
+    font-size:16px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+    font-weight:600;
+}
+
+.btn-primary{
+    background:white;
+    color:#2563eb;
+}
+
+.btn-primary:hover{
+    background:#e5e7eb;
+    transform:translateY(-3px);
+}
+
+.btn-secondary{
+    background:transparent;
+    border:2px solid white;
+    color:white;
+}
+
+.btn-secondary:hover{
+    background:white;
+    color:#2563eb;
+}
+
+/* ================= FEATURES ================= */
+
+.features{
+    padding:80px 8%;
+    text-align:center;
+    background:white;
+}
+
+.features h2{
+    font-size:2.5rem;
+    color:#2563eb;
+    margin-bottom:50px;
+}
+
+.feature-cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#f8fafc;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 6px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#2563eb;
+    margin-bottom:18px;
+}
+
+.card p{
+    color:#666;
+    line-height:1.6;
+}
+
+/* ================= WORKFLOW ================= */
+
+.workflow{
+    padding:80px 8%;
+    background:#eef4ff;
+    text-align:center;
+}
+
+.workflow h2{
+    font-size:2.5rem;
+    color:#2563eb;
+    margin-bottom:50px;
+}
+
+.steps{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:25px;
+}
+
+.step{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 6px 20px rgba(0,0,0,.08);
+}
+
+.step h3{
+    font-size:2.5rem;
+    margin-bottom:15px;
+}
+
+.step p{
+    font-size:16px;
+    color:#555;
+}
+
+/* ================= STATS ================= */
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+    padding:80px 8%;
+    background:white;
+}
+
+.stat-box{
+    background:#2563eb;
+    color:white;
+    padding:35px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.stat-box h2{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+.stat-box p{
+    font-size:18px;
+}
+
+/* ================= CTA ================= */
+
+.cta{
+    background:linear-gradient(135deg,#1d4ed8,#2563eb);
+    color:white;
+    text-align:center;
+    padding:80px 8%;
+}
+
+.cta h2{
+    font-size:2.5rem;
+    margin-bottom:20px;
+}
+
+.cta p{
+    font-size:18px;
+    margin-bottom:30px;
+    line-height:1.6;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.7rem;
+}
+
+.hero h2{
+    font-size:1.4rem;
+}
+
+.hero p{
+    font-size:1rem;
+}
+
+.features h2,
+.workflow h2,
+.cta h2{
+    font-size:2rem;
+}
+
+.hero-buttons{
+    flex-direction:column;
+    align-items:center;
+}
+
+.btn-primary,
+.btn-secondary{
+    width:220px;
+}
+
+}
